@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jarvis – Dein persönlicher KI-Assistent. Gebaut für Firefox. Intelligent, schnell und immer für dich da." />
+  <title>J.A.R.V.I.S – KI Assistent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <nav class="nav" aria-label="Hauptnavigation">
+      <div class="nav-logo">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        <span class="logo-text">J.A.R.V.I.S</span>
+      </div>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">Über mich</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#chat" class="nav-link">Chat</a></li>
+        <li><a href="#status" class="nav-link">Status</a></li>
+      </ul>
+      <div class="nav-status">
+        <span class="status-dot" id="statusDot" aria-label="Online-Status"></span>
+        <span class="status-label" id="statusLabel">Online</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-icon">🤖</span>
+          <span>KI-Assistent v2.0</span>
+        </div>
+        <h1 class="hero-title" id="heroTitle">
+          Hallo, ich bin<br />
+          <span class="gradient-text">J.A.R.V.I.S</span>
+        </h1>
+        <p class="hero-subtitle">
+          <span class="typing-text" id="typingText"></span><span class="cursor" aria-hidden="true">|</span>
+        </p>
+        <p class="hero-description">
+          Dein persönlicher KI-Assistent — intelligent, schnell und immer für dich da. 
+          Ich laufe direkt in deinem Firefox-Browser und stehe rund um die Uhr bereit.
+        </p>
+        <div class="hero-actions">
+          <a href="#chat" class="btn btn-primary" id="startChatBtn">
+            <span>Gespräch starten</span>
+            <span class="btn-icon" aria-hidden="true">→</span>
+          </a>
+          <a href="#features" class="btn btn-secondary" id="featuresBtn">
+            <span>Meine Features</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Verfügbar</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Lokal</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">Firefox</span>
+            <span class="stat-label">Optimiert</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb-container">
+          <div class="orb orb-outer"></div>
+          <div class="orb orb-middle"></div>
+          <div class="orb orb-inner"></div>
+          <div class="orb-core">
+            <span class="orb-symbol">J</span>
+          </div>
+          <div class="orb-ring ring-1"></div>
+          <div class="orb-ring ring-2"></div>
+          <div class="orb-ring ring-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Über mich</span>
+          <h2 class="section-title" id="aboutTitle">Was ist J.A.R.V.I.S?</h2>
+          <p class="section-subtitle">
+            Just A Rather Very Intelligent System — Dein persönlicher digitaler Begleiter
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              <strong>J.A.R.V.I.S</strong> ist ein fortschrittlicher KI-Assistent, der direkt in deinem 
+              <strong>Firefox-Browser</strong> läuft. Ohne Installation, ohne Wartezeiten — einfach öffnen und loslegen.
+            </p>
+            <p>
+              Inspiriert vom legendären KI-Assistenten aus den Marvel-Universen wurde Jarvis entwickelt, 
+              um dir bei alltäglichen Aufgaben, Fragen und Projekten zu helfen — schnell, präzise und zuverlässig.
+            </p>
+            <p>
+              Von der einfachen Recherche bis hin zur komplexen Problemlösung — Jarvis ist immer bereit, 
+              dir mit intelligenten Antworten und Analysen zur Seite zu stehen.
+            </p>
+            <div class="about-tags">
+              <span class="tag">🔵 Firefox Native</span>
+              <span class="tag">🟢 KI-gestützt</span>
+              <span class="tag">🟡 Datenschutzkonform</span>
+              <span class="tag">🔴 Immer Online</span>
+            </div>
+          </div>
+          <div class="about-card-grid">
+            <div class="info-card" id="card-mission">
+              <div class="info-card-icon">🎯</div>
+              <h3>Mission</h3>
+              <p>Künstliche Intelligenz einfach und zugänglich für jeden machen.</p>
+            </div>
+            <div class="info-card" id="card-tech">
+              <div class="info-card-icon">⚙️</div>
+              <h3>Technologie</h3>
+              <p>Modernste KI-Algorithmen, direkt im Browser ausgeführt.</p>
+            </div>
+            <div class="info-card" id="card-privacy">
+              <div class="info-card-icon">🔒</div>
+              <h3>Privatsphäre</h3>
+              <p>Deine Daten bleiben bei dir — keine externe Übermittlung.</p>
+            </div>
+            <div class="info-card" id="card-speed">
+              <div class="info-card-icon">⚡</div>
+              <h3>Geschwindigkeit</h3>
+              <p>Blitzschnelle Antworten — optimiert für Firefox's Engine.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features" aria-labelledby="featuresTitle">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Features</span>
+          <h2 class="section-title" id="featuresTitle">Was kann ich für dich tun?</h2>
+          <p class="section-subtitle">
+            Intelligente Funktionen, die deinen Alltag revolutionieren
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card" id="feature-chat">
+            <div class="feature-icon">💬</div>
+            <h3 class="feature-title">Intelligenter Chat</h3>
+            <p class="feature-desc">Natürliche Konversationen auf Deutsch und Englisch. Stelle Fragen, erhalte präzise Antworten.</p>
+            <div class="feature-badge">Neu</div>
+          </div>
+          <div class="feature-card" id="feature-analyse">
+            <div class="feature-icon">🔍</div>
+            <h3 class="feature-title">Text-Analyse</h3>
+            <p class="feature-desc">Analysiere Texte, erkenne Muster und erhalte detaillierte Zusammenfassungen.</p>
+          </div>
+          <div class="feature-card" id="feature-code">
+            <div class="feature-icon">💻</div>
+            <h3 class="feature-title">Code-Assistent</h3>
+            <p class="feature-desc">Hilfe beim Programmieren: Debugging, Erklärungen und Code-Generierung auf Knopfdruck.</p>
+            <div class="feature-badge">Beliebt</div>
+          </div>
+          <div class="feature-card" id="feature-translate">
+            <div class="feature-icon">🌍</div>
+            <h3 class="feature-title">Übersetzung</h3>
+            <p class="feature-desc">Sofortige Übersetzungen in über 50 Sprachen — direkt im Browser, kein Seitenwechsel nötig.</p>
+          </div>
+          <div class="feature-card" id="feature-memory">
+            <div class="feature-icon">🧠</div>
+            <h3 class="feature-title">Kontext-Gedächtnis</h3>
+            <p class="feature-desc">Jarvis erinnert sich an den Gesprächsverlauf und liefert kontextbewusste Antworten.</p>
+          </div>
+          <div class="feature-card" id="feature-voice">
+            <div class="feature-icon">🎙️</div>
+            <h3 class="feature-title">Spracheingabe</h3>
+            <p class="feature-desc">Sprich mit Jarvis — Spracherkennung direkt über die Firefox Web Speech API.</p>
+            <div class="feature-badge">Beta</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chat Section -->
+    <section class="section chat-section" id="chat" aria-labelledby="chatTitle">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Chat</span>
+          <h2 class="section-title" id="chatTitle">Sprich mit Jarvis</h2>
+          <p class="section-subtitle">Stelle deine Frage — ich bin bereit</p>
+        </div>
+        <div class="chat-wrapper">
+          <div class="chat-box" id="chatBox" role="log" aria-live="polite" aria-label="Chat-Verlauf">
+            <div class="chat-message jarvis" id="welcomeMsg">
+              <div class="chat-avatar" aria-hidden="true">J</div>
+              <div class="chat-bubble">
+                <p>Hallo! Ich bin <strong>J.A.R.V.I.S</strong> 👋</p>
+                <p>Wie kann ich dir heute helfen? Du kannst mich alles fragen — ich bin für dich da.</p>
+                <span class="chat-time">Jetzt</span>
+              </div>
+            </div>
+          </div>
+          <div class="chat-input-area">
+            <div class="chat-input-wrapper">
+              <textarea
+                class="chat-input"
+                id="chatInput"
+                placeholder="Schreib eine Nachricht an Jarvis..."
+                rows="1"
+                aria-label="Nachricht an Jarvis"
+                maxlength="2000"
+              ></textarea>
+              <div class="chat-actions">
+                <button class="btn-icon-action" id="voiceBtn" title="Spracheingabe" aria-label="Spracheingabe aktivieren">
+                  🎙️
+                </button>
+                <button class="btn-send" id="sendBtn" aria-label="Nachricht senden">
+                  <span>Senden</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+            <p class="chat-hint">Drücke <kbd>Enter</kbd> zum Senden · <kbd>Shift+Enter</kbd> für neue Zeile</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Status Section -->
+    <section class="section status-section" id="status" aria-labelledby="statusTitle">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">System</span>
+          <h2 class="section-title" id="statusTitle">System Status</h2>
+          <p class="section-subtitle">Echtzeit-Überwachung aller Jarvis-Komponenten</p>
+        </div>
+        <div class="status-grid">
+          <div class="status-card" id="status-core">
+            <div class="status-indicator online" aria-label="Online"></div>
+            <div class="status-info">
+              <h3>KI-Kern</h3>
+              <p>Vollständig operativ</p>
+            </div>
+            <div class="status-value">100%</div>
+          </div>
+          <div class="status-card" id="status-firefox">
+            <div class="status-indicator online" aria-label="Online"></div>
+            <div class="status-info">
+              <h3>Firefox Engine</h3>
+              <p>Verbunden und aktiv</p>
+            </div>
+            <div class="status-value">Aktiv</div>
+          </div>
+          <div class="status-card" id="status-speech">
+            <div class="status-indicator checking" aria-label="Prüfen"></div>
+            <div class="status-info">
+              <h3>Spracherkennung</h3>
+              <p>Web Speech API</p>
+            </div>
+            <div class="status-value" id="speechStatus">Prüfen...</div>
+          </div>
+          <div class="status-card" id="status-memory">
+            <div class="status-indicator online" aria-label="Online"></div>
+            <div class="status-info">
+              <h3>Gedächtnis</h3>
+              <p>Session-Speicher aktiv</p>
+            </div>
+            <div class="status-value" id="memoryUsage">0 KB</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        <span class="logo-text">J.A.R.V.I.S</span>
+      </div>
+      <p class="footer-text">
+        Just A Rather Very Intelligent System · Entwickelt von <strong>capo0202</strong>
+      </p>
+      <p class="footer-text">Optimiert für Firefox · © 2026</p>
+      <a href="#top" class="scroll-top" aria-label="Zurück nach oben">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/jarvis.js"></script>
+</body>
+</html>
